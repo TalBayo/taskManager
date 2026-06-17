@@ -67,17 +67,4 @@ For further reference, consider the official Spring Boot documentation:
 - `PUT /api/tasks/{id}` – Update task
 - `DELETE /api/tasks/{id}` – Delete task
 - `PATCH /api/tasks/{id}/complete` – Mark task as completed
-
----
-
-## Database Configuration
-
-Example `application.properties`:
-
-```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/taskdb
-spring.datasource.username=root
-spring.datasource.password=your_password
-
-spring.jpa.hibernate.ddl-auto=update
-spring.jpa.show-sql=true
+- 
